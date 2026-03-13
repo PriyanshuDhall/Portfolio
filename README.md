@@ -1,4 +1,4 @@
-# Eesha's Portfolio
+# Priyanshu's Portfolio
 
 A modern, interactive portfolio website built with React and TypeScript, showcasing my projects and skills in Data Science and AI/ML.
 
